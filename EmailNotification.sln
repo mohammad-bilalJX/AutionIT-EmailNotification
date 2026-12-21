@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.40629.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationLibrary", "NotificationLibrary\NotificationLibrary.csproj", "{1EDD54C9-17DB-41E3-824F-EF066623046C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JAuctionEmailNotification", "JAuctionEmailNotification\JAuctionEmailNotification.csproj", "{66B82952-EF8F-4FE8-B08B-FD99C97BAD55}"
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 3
+		SccProjectName0 = \u0022$/EmailNotification\u0022,\u0020KEGAAAAA
+		SccLocalPath0 = .
+		SccProvider0 = MSSCCI:Microsoft\u0020Visual\u0020SourceSafe
+		CanCheckoutShared = false
+		SccProjectUniqueName1 = JAuctionEmailNotification\\JAuctionEmailNotification.csproj
+		SccLocalPath1 = .
+		SccProjectFilePathRelativizedFromConnection1 = JAuctionEmailNotification\\
+		SccProjectUniqueName2 = NotificationLibrary\\NotificationLibrary.csproj
+		SccLocalPath2 = .
+		SccProjectFilePathRelativizedFromConnection2 = NotificationLibrary\\
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1EDD54C9-17DB-41E3-824F-EF066623046C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EDD54C9-17DB-41E3-824F-EF066623046C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EDD54C9-17DB-41E3-824F-EF066623046C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EDD54C9-17DB-41E3-824F-EF066623046C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66B82952-EF8F-4FE8-B08B-FD99C97BAD55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66B82952-EF8F-4FE8-B08B-FD99C97BAD55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66B82952-EF8F-4FE8-B08B-FD99C97BAD55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66B82952-EF8F-4FE8-B08B-FD99C97BAD55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
